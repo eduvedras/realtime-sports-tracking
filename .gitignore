@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# SportsMOT is CC BY-NC, no redistribution
+data/
+# Model weights and engines
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+# Training outputs (Ultralytics writes here)
+runs/
