@@ -1,8 +1,8 @@
 # Real-time sports player tracking
 
-![Players tracked with boxes and IDs in a college basketball game; the referee is correctly not tracked](docs/demo.jpg)
+![Players tracked with boxes and track IDs through a few seconds of a college basketball game as the camera pans; the referee is correctly not tracked](docs/demo.webp)
 
-<sub>Output of the full GPU pipeline (`rtt_run`, FP16, ~270 FPS) on footage the model never saw in training. The model detects players only, so the referee gets no box. Footage: [*Hawaii Basketball – Highlights From Northern Arizona Game*](https://commons.wikimedia.org/wiki/File:Hawaii_Basketball_-_Highlights_From_Northern_Arizona_Game.webm) by Warrior Insider, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), via Wikimedia Commons; frame resized to 720p, with boxes and IDs drawn by this project.</sub>
+<sub>Output of the full GPU pipeline (`rtt_run`, FP16, ~270 FPS) on footage the model never saw in training: 5.6 s at the original 25 fps, with the tracker's ID above each box. The model detects players only, so the referee gets no box. Footage: [*Hawaii Basketball – Highlights From Northern Arizona Game*](https://commons.wikimedia.org/wiki/File:Hawaii_Basketball_-_Highlights_From_Northern_Arizona_Game.webm) by Warrior Insider, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), via Wikimedia Commons; resized to 720p for the pipeline and to 800 px wide for this animation, with boxes and IDs drawn by this project.</sub>
 
 Detect and track players in live sports video in C++/CUDA: YOLO26s on TensorRT, a C++ ByteTrack tracker, and a GPU pipeline from decode to overlay. Every optimization has its own flag and is measured against a naive baseline, so each row of the results table can be reproduced on its own.
 
