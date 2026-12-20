@@ -105,13 +105,6 @@ uv run rtt-report                 # results/RESULTS.md + charts
 
 Engines are built on the GPU that runs them; they are never shipped.
 
-## Status and next steps
-
-- **Linux:** the C++ code is portable (CMake, no Windows APIs outside `#ifdef _WIN32` in the app), and `docker/Dockerfile` builds it on NVIDIA's TensorRT image. That image hasn't been run yet: all numbers above are Windows/WDDM.
-- **Live latency** is measured with the GPU's default power management: between frames at 25 fps the laptop GPU drops to ~390 MHz. Locked clocks (`nvidia-smi -lgc`, admin) would lower every live number.
-- **INT8** costs 1.9 mAP50-95 points for +20% throughput. Keeping the detection head in FP16 (mixed precision) is the next thing to try.
-- **A frame-drop policy for live input:** today a backlog is absorbed by the bounded queues, not dropped.
-
 ## Data and licences
 
 - Code: AGPL-3.0, because it builds on [Ultralytics](https://github.com/ultralytics/ultralytics).
