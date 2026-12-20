@@ -7,7 +7,7 @@ wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv*/
 
 # SportsMOT is CC BY-NC, no redistribution
 data/
@@ -19,3 +19,23 @@ data/
 *.trt
 # Training outputs (Ultralytics writes here)
 runs/
+
+# Fine-tuned weights, ONNX and engines
+models/
+# Downloaded base weights (Ultralytics drops them in the working dir)
+yolo*.pt
+# CMake / Visual Studio
+out/
+.vs/
+CMakeUserPresets.json
+
+
+# Output videos contain SportsMOT frames (CC BY-NC, no redistribution)
+*.mp4
+# Scratch output of the eval and bench scripts (regenerated; only the scores are kept)
+results/_*
+
+# Native toolchain (scripts/setup_deps.ps1) and logs
+third_party/
+logs/
+
