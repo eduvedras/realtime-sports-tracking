@@ -1,0 +1,38 @@
+{
+  "model": "yolo26s.pt",
+  "imgsz": 1280,
+  "val_split": "SportsMOT val, every 10th frame",
+  "epochs_run": 30,
+  "batch": 4,
+  "mAP50": 0.9838,
+  "mAP50_95": 0.8504,
+  "latency_ms_per_image": {
+    "preprocess": 1.68,
+    "inference": 12.29,
+    "loss": 0.0,
+    "postprocess": 0.25
+  },
+  "heads": {
+    "nms_free": {
+      "mAP50": 0.9838,
+      "mAP50_95": 0.8504,
+      "latency_ms_per_image": {
+        "preprocess": 1.68,
+        "inference": 12.29,
+        "loss": 0.0,
+        "postprocess": 0.25
+      }
+    },
+    "one2many_nms": {
+      "mAP50": 0.9837,
+      "mAP50_95": 0.8496,
+      "latency_ms_per_image": {
+        "preprocess": 1.7,
+        "inference": 12.01,
+        "loss": 0.0,
+        "postprocess": 1.17
+      }
+    }
+  },
+  "note": "PyTorch FP32, batch 1, Ultralytics pipeline; Windows/WDDM laptop RTX 3070. Top-level numbers are the NMS-free head, the one exported to ONNX/TensorRT."
+}

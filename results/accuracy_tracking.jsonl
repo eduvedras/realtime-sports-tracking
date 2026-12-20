@@ -1,0 +1,5 @@
+{"tracker": "trt_fp32", "HOTA": 58.29, "DetA": 74.98, "AssA": 45.38, "MOTA": 90.74, "IDF1": 64.14, "IDSW": 2181}
+{"tracker": "trt_fp16", "HOTA": 58.19, "DetA": 74.95, "AssA": 45.24, "MOTA": 90.71, "IDF1": 64.16, "IDSW": 2220}
+{"tracker": "fp16_video_cpu_path", "HOTA": 57.33, "DetA": 74.64, "AssA": 44.1, "MOTA": 90.69, "IDF1": 63.18, "IDSW": 2158}
+{"tracker": "fp16_video_gpu_path", "HOTA": 58.75, "DetA": 74.84, "AssA": 46.18, "MOTA": 90.82, "IDF1": 65.28, "IDSW": 2165}
+{"tracker": "trt_int8", "HOTA": 56.95, "DetA": 74.11, "AssA": 43.82, "MOTA": 90.07, "IDF1": 63.14, "IDSW": 2117}

@@ -1,0 +1,104 @@
+{
+  "config": {
+    "cameras": 1,
+    "decode": "nvdec",
+    "encode": "cpu",
+    "engine": "models\\yolo26s_sportsmot.fp16.engine",
+    "gpu_preprocess": true,
+    "inputs": [
+      "data\\videos\\bench.mp4"
+    ],
+    "overlay": "cpu",
+    "pinned": true,
+    "pipelined": false,
+    "realtime": true,
+    "slots": 4,
+    "warmup": 50
+  },
+  "e2e_ms": {
+    "max": 38.8765,
+    "mean": 23.17487131891632,
+    "n": 2104,
+    "p50": 23.2568,
+    "p90": 30.2777,
+    "p99": 34.6024
+  },
+  "env": {
+    "cuda_driver": "13.0",
+    "cuda_runtime": "13.0",
+    "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "os": "Windows (WDDM)",
+    "tensorrt": "10.16.1"
+  },
+  "fps": 24.999514267992737,
+  "frames": 2104,
+  "gpu_mem_mb": 492.1328125,
+  "label": "+ NVDEC decode (frames stay on the GPU for inference)",
+  "stages_ms": {
+    "decode": {
+      "max": 6.5357,
+      "mean": 2.7955648288973327,
+      "n": 2104,
+      "p50": 2.7229,
+      "p90": 3.3345,
+      "p99": 5.1218
+    },
+    "download": {
+      "max": 0.2337,
+      "mean": 0.07749120722433457,
+      "n": 2104,
+      "p50": 0.0692,
+      "p90": 0.1223,
+      "p99": 0.179
+    },
+    "encode": {
+      "max": 12.6383,
+      "mean": 5.229087072243343,
+      "n": 2104,
+      "p50": 4.9442,
+      "p90": 6.6277,
+      "p99": 8.9906
+    },
+    "inference": {
+      "max": 21.6732,
+      "mean": 11.125279705323193,
+      "n": 2104,
+      "p50": 11.8311,
+      "p90": 17.6088,
+      "p99": 21.2256
+    },
+    "overlay": {
+      "max": 7.4046,
+      "mean": 2.6176372148288976,
+      "n": 2104,
+      "p50": 2.4266,
+      "p90": 3.2213,
+      "p99": 5.3831
+    },
+    "postprocess": {
+      "max": 0.0815,
+      "mean": 0.011729847908745256,
+      "n": 2104,
+      "p50": 0.0092,
+      "p90": 0.0252,
+      "p99": 0.0331
+    },
+    "preprocess": {
+      "max": 0.7385,
+      "mean": 0.16515161596958186,
+      "n": 2104,
+      "p50": 0.1584,
+      "p90": 0.3366,
+      "p99": 0.3766
+    },
+    "track": {
+      "max": 0.5165,
+      "mean": 0.0810016634980989,
+      "n": 2104,
+      "p50": 0.0696,
+      "p90": 0.1264,
+      "p99": 0.2293
+    }
+  },
+  "wall_ms": 84161.6352
+}

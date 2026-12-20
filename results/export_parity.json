@@ -1,0 +1,23 @@
+{
+  "images": 50,
+  "pytorch_boxes": 544,
+  "matched": 544,
+  "match_rate": 1.0,
+  "worst_iou": 1.0,
+  "worst_conf_diff": 0.00011,
+  "criteria": "IoU >= 0.95 and |conf diff| <= 0.01, conf >= 0.25",
+  "pass": true,
+  "onnx_tensors": {
+    "images": [
+      "batch",
+      3,
+      "height",
+      "width"
+    ],
+    "output0": [
+      "batch",
+      300,
+      6
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{"name": "pytorch_fp32", "mAP50": 0.9822, "mAP50_95": 0.8496, "gt_boxes": 29715}
+{"name": "trt_fp32", "mAP50": 0.982, "mAP50_95": 0.8489, "gt_boxes": 29715}
+{"name": "trt_fp16", "mAP50": 0.982, "mAP50_95": 0.849, "gt_boxes": 29715}
+{"name": "fp16_video_cpu_path", "mAP50": 0.9817, "mAP50_95": 0.8478, "gt_boxes": 29715}
+{"name": "fp16_video_gpu_path", "mAP50": 0.9821, "mAP50_95": 0.8484, "gt_boxes": 29715}
+{"name": "trt_int8", "mAP50": 0.9747, "mAP50_95": 0.8297, "gt_boxes": 29715}
